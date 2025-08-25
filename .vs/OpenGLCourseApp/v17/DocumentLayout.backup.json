@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shofi\\source\\repos\\TriangleBoat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AAA4F97-35F9-487B-B818-84E248904A8B}|OpenGLCourseApp\\OpenGLCourseApp.vcxproj|C:\\Users\\shofi\\source\\repos\\TriangleBoat\\OpenGLCourseApp\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3AAA4F97-35F9-487B-B818-84E248904A8B}|OpenGLCourseApp\\OpenGLCourseApp.vcxproj|solutionrelative:OpenGLCourseApp\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\shofi\\source\\repos\\TriangleBoat\\OpenGLCourseApp\\main.cpp",
+              "RelativeDocumentMoniker": "OpenGLCourseApp\\main.cpp",
+              "ToolTip": "C:\\Users\\shofi\\source\\repos\\TriangleBoat\\OpenGLCourseApp\\main.cpp",
+              "RelativeToolTip": "OpenGLCourseApp\\main.cpp",
+              "ViewState": "AgIAACoAAAAAAAAAAAAkwC8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-04T18:07:54.814Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
